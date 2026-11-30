@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141816">
+  <meta name="description" content="Organize clientes, produtos, orçamentos e compras de reposição no seu Android. Baixe a versão mais recente do KoalaStore.">
+  <meta property="og:title" content="KoalaStore — Download para Android">
+  <meta property="og:description" content="Clientes, produtos e orçamentos no seu Android. Seus cadastros ficam no celular.">
+  <meta property="og:image" content="https://storinoz.github.io/KoalaStore-releases/koalastore.png">
+  <meta property="og:type" content="website">
+  <title>KoalaStore — Download para Android</title>
+  <link rel="canonical" href="https://storinoz.github.io/KoalaStore-releases/">
+  <link rel="icon" href="koalastore.png" type="image/png">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="downloads.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <div class="page">
+    <header class="header">
+      <a class="brand" href="./" aria-label="KoalaStore — início">
+        <img src="koalastore.png" width="42" height="42" alt="">
+        <span>KoalaStore</span>
+      </a>
+      <div class="header-actions">
+        <a class="repository" href="https://github.com/storinoz/KoalaStore-releases" target="_blank" rel="noopener noreferrer">
+          Repositório <span aria-hidden="true">↗</span>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg>
+          <span id="theme-label">Claro</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-copy">
+          <p class="eyebrow">PARA QUEM VENDE EM PEQUENA ESCALA</p>
+          <h1 id="headline">Clientes, produtos<br>e orçamentos<br><em>no seu Android.</em></h1>
+          <p class="description">Cadastre clientes e produtos, monte orçamentos e acompanhe as compras de reposição. Seus cadastros ficam no celular.</p>
+
+          <div class="download-area">
+            <div class="download-heading">
+              <h2>Baixe o KoalaStore</h2>
+              <span class="version" id="active-version" aria-live="polite">Consultando versão…</span>
+            </div>
+            <a class="download" id="android-download" href="https://github.com/storinoz/KoalaStore-releases/releases/latest">
+              <svg class="android" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m6.7 5-2-3 .9-.6L7.7 4a10 10 0 0 1 8.6 0l2.1-2.6.9.6-2 3A8.9 8.9 0 0 1 22 12H2a8.9 8.9 0 0 1 4.7-7M7.5 7A1 1 0 1 0 7.5 9a1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2M4 13h16v6a2 2 0 0 1-2 2h-1v2h-2v-2H9v2H7v-2H6a2 2 0 0 1-2-2z"/></svg>
+              <span>
+                <strong id="download-label">Baixar para Android</strong>
+                <small id="android-info">Android 8.0 ou superior · APK</small>
+              </span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg>
+            </a>
+            <p class="download-note" id="download-status" role="status">Buscando a versão mais recente para download.</p>
+            <button class="retry" id="retry" type="button" hidden>Tentar novamente</button>
+            <noscript><p class="download-note">O botão abre a última versão publicada no GitHub.</p></noscript>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="orbit" aria-hidden="true"></div>
+          <img class="mascot" src="koalastore.png" width="512" height="512" alt="Logo do KoalaStore: um coala cinza com uma etiqueta de preço verde" fetchpriority="high">
+        </div>
+      </section>
+
+      <section class="features" aria-labelledby="features-title">
+        <div class="section-intro">
+          <p class="eyebrow">NO DIA A DIA</p>
+          <h2 id="features-title">O que você pode <br>organizar no app</h2>
+        </div>
+        <div class="feature-list">
+          <article>
+            <h3>Clientes e produtos</h3>
+            <p>Guarde contatos, crie suas categorias e cadastre os preços dos produtos.</p>
+          </article>
+          <article>
+            <h3>Orçamentos</h3>
+            <p>Acompanhe pagamento e entrega e envie o orçamento por texto ou PDF no WhatsApp.</p>
+          </article>
+          <article>
+            <h3>Compras de reposição</h3>
+            <p>Registre as compras e confira os custos e os preços de venda recomendados.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="installation" aria-labelledby="installation-title">
+        <h2 id="installation-title">Instalação e atualizações</h2>
+        <p>Abra o APK no celular e siga o instalador do Android. Se já usa o KoalaStore, escolha <strong>Atualizar</strong> para manter seus cadastros.</p>
+        <p>Depois, você pode consultar novas versões em <strong>Configurações → Verificar atualizações</strong>. O app funciona offline e usa a internet para buscar ou baixar atualizações.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>KoalaStore <span aria-hidden="true">·</span> By KoalaBoy</p>
+      <nav aria-label="Links do projeto">
+        <a href="https://github.com/storinoz/KoalaStore-releases/releases">Todas as versões</a>
+        <a href="https://github.com/storinoz/KoalaStore-releases/releases/latest">Notas da versão</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
