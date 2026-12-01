@@ -1,7 +1,7 @@
 (() => {
   'use strict';
-  const repository = 'https://github.com/storinoz/KoalaStore-releases';
-  const endpoint = 'https://api.github.com/repos/storinoz/KoalaStore-releases/releases/latest';
+  const repository = 'https://github.com/storinoz/koalastore-releases';
+  const endpoint = 'https://api.github.com/repos/storinoz/koalastore-releases/releases/latest';
   const button = document.getElementById('android-download');
   const version = document.getElementById('active-version');
   const status = document.getElementById('download-status');

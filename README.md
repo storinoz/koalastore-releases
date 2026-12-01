@@ -2,9 +2,9 @@
 
 Aplicativo Android para organizar clientes, produtos, orçamentos e compras de reposição.
 
-[Conhecer o aplicativo e baixar](https://storinoz.github.io/KoalaStore-releases/)
+[Conhecer o aplicativo e baixar](https://storinoz.github.io/koalastore-releases/)
 
-[Baixar a versão mais recente](https://github.com/storinoz/KoalaStore-releases/releases/latest)
+[Baixar a versão mais recente](https://github.com/storinoz/koalastore-releases/releases/latest)
 
 Requer Android 8.0 ou superior. Uma instalação nova começa vazia, pronta para cadastrar seus próprios clientes, categorias e produtos.
 
